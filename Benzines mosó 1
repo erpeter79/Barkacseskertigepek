@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ads>
+  <ad>
+    <id>benzin-moso-280-001</id>
+    <title><![CDATA[Benzines mosó 280bar Új magas nyomású mosó sterimob sterimo]]></title>
+    <description><![CDATA[Eladó a képeken látható, teljesen ÚJ, dobozolt benzines magasnyomású mosó. Robusztus felépítés és nagy teljesítmény (7.5 HP motor). Maximális nyomás: 280 bar. Személyesen átvehető Mátészalkán. Futár megoldható!]]></description>
+    <price>80000</price>
+    <category>1020</category>
+    <type>s</type>
+    <county>Szabolcs-Szatmár-Bereg</county>
+    <settlement><![CDATA[Mátészalka]]></settlement>
+    <zip_code>4700</zip_code>
+    <images>
+      <image main="1">https://i.postimg.cc/9F4GfXmP/29231.jpg</image>
+      <image>https://i.postimg.cc/mD8zM6V6/29233.jpg</image>
+      <image>https://i.postimg.cc/qR8vHqXF/29235.jpg</image>
+      <image>https://i.postimg.cc/Xvj9S9zW/29237.jpg</image>
+    </images>
+    <seller_name><![CDATA[Barkács gépek online]]></seller_name>
+    <seller_phone>+36702304982</seller_phone>
+    <seller_email>ablovar@hotmail.com</seller_email>
+  </ad>
+</ads>
